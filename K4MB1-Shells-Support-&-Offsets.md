@@ -439,9 +439,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
             },
         },
     },
-
-    -- ## Start of Custom Shells ## --
-
+    -- Start of Paid Shells --
     -- Medium Housing Shells V1 https://www.k4mb1maps.com/package/4672307
 
     ["Medium 2"] = { 
