@@ -8,9 +8,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 ## Installation Instructions
 
 1. Make sure you have downloaded the shells from Keymaster and added have them to your server resources.
-2. Copy the required shell info that you need into ps-housing/shared/config.lua, Around Line 117 under Config.Shells.
+2. Copy the required shell info that you need into `ps-housing/shared/config.lua` Around Line 117 under Config.Shells.
 
 ## Config Info
+
 ```lua
     ["Standard Motel"] = {
         label = "Standard Motel",
