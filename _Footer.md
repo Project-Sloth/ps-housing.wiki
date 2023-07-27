@@ -8,7 +8,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 ## Installation Instructions
 
 1. Make sure you have downloaded the shells from Keymaster and added have them to your server resources.
-2. Copy the required shell info that you need into `ps-housing/shared/config.lua` Around Line 117 under Config.Shells.
+2. Copy the required shell info that you need into `ps-housing/shared/config.lua` (Around Line 117 under Config.Shells.
 
 ## Config Info
 
@@ -441,9 +441,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    -- ## Start of Custom Shells ## --
-
-    ["Medium 2"] = { -- Offset Done
+    ["Medium 2"] = { 
         label = "Medium 2",
         hash = `shell_medium2`,
         doorOffset = { x = 6.054199, y = 0.382324, z = 0.33, h = 183.214432, width = 2.0  },
@@ -459,7 +457,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Medium 3"] = {  -- Offset Done
+    ["Medium 3"] = {  
         label = "Medium 3",
         hash = `shell_medium3`,
         doorOffset = { x = -2.531494, y = 7.683968, z = 1.199226, h = 9.501015, width = 2.0  },
@@ -475,7 +473,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Banham"] = { -- Offset Done
+    ["Banham"] = { 
         label = "Banham",
         hash = `shell_banham`,
         doorOffset = { x = -3.309204, y = -1.633553, z = 1.546971, h = 273.254150, width = 2.0  },
@@ -491,7 +489,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Westons"] = { -- Offsets Done
+    ["Westons"] = { 
         label = "Westons",
         hash = `shell_westons`,
         doorOffset = { x = 4.260498, y = 10.597954, z = 1.359489, h = 355.482849, width = 2.0  },
@@ -507,7 +505,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Westons 2"] = { -- Offsets Done
+    ["Westons 2"] = { 
         label = "Westons 2",
         hash = `shell_westons2`,
         doorOffset = { x = -1.785950, y = 10.628555, z = 1.359482, h =357.443848, width = 2.0  },
@@ -523,7 +521,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Classic House"] = { -- Offset Done
+    ["Classic House"] = { 
         label = "Classic House",
         hash = `classichouse_shell`,
         doorOffset = { x = 4.673340, y = -2.040459, z = -2.374672, h = 267.887787, width = 2.0  },
@@ -539,7 +537,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Classic House 2"] = { -- Offset Done
+    ["Classic House 2"] = { 
         label = "Classic House 2",
         hash = `classichouse2_shell`,
         doorOffset = { x = 4.774292, y = -2.059242, z = -2.374664, h = 271.965576, width = 2.0 },
@@ -555,7 +553,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Classic House 3"] = {  -- Offset Done
+    ["Classic House 3"] = {  
         label = "Classic House 3",
         hash = `classichouse3_shell`,
         doorOffset = { x = 4.698425, y = -2.107468, z = -2.374580, h = 274.642731, width = 2.0 },
@@ -571,7 +569,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Highend House 1"] = { -- Offset Done
+    ["Highend House 1"] = { 
         label = "Highend House 1",
         hash = `shell_apartment1`,
         doorOffset = { x = -2.065613, y = 9.043091, z = 4.212166, h = 9.205745, width = 2.0 },
@@ -587,7 +585,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Highend House 2"] = { -- Offset Done
+    ["Highend House 2"] = { 
         label = "Highend House 2",
         hash = `shell_apartment2`,
         doorOffset = { x = -2.120056, y = 9.027351, z = 4.212135, h = 358.497131, width = 2.0 },
@@ -603,7 +601,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Highend House 3"] = { -- Offset Done
+    ["Highend House 3"] = { 
         label = "Highend House 3",
         hash = `shell_apartment3`,
         doorOffset = { x = 11.797729, y = 4.479141, z = 4.019722, h = 298.838257, width = 2.0 },
@@ -619,7 +617,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Deluxe House 1"] = { -- Offset Done
+    ["Deluxe House 1"] = { 
         label = "Deluxe House 1",
         hash = `shell_highend`,
         doorOffset = { x = -22.304382, y = -0.381943, z = 8.217484, h = 90.820076, width = 2.0 },
@@ -635,7 +633,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Deluxe House 2"] = {  -- Offset Done
+    ["Deluxe House 2"] = {  
         label = "Deluxe House 2",
         hash = `shell_highendv2`,
         doorOffset = { x = -10.422729, y = 1.049477, z = 2.554939, h = 89.392380, width = 2.0 },
@@ -651,7 +649,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Stash House 1"] = {  -- Offset Done
+    ["Stash House 1"] = {  
         label = "Stash House 1",
         hash = `stashhouse_shell`,
         doorOffset = { x = 21.884460, y = -0.477188, z = -0.860867, h = 265.865234, width = 2.0 },
@@ -667,7 +665,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Stash House 2"] = {  -- Offset Done
+    ["Stash House 2"] = {  
         label = "Stash House 2",
         hash = `stashhouse2_shell`,
         doorOffset = { x = -1.904419, y = 2.107719, z = 0.001724, h = 90.334167, width = 2.0 },
@@ -683,7 +681,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Garage Low"] = {  -- Offset Done
+    ["Garage Low"] = {  
         label = "Garage Low",
         hash = `shell_garages`,
         doorOffset = { x = 5.884705, y = 3.771614, z = 0.890028, h = 358.834900, width = 2.0 },
@@ -699,7 +697,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Garage High"] = { -- Offset Done
+    ["Garage High"] = { 
         label = "Garage High",
         hash = `shell_garagel`,
         doorOffset = { x = 13.139648, y = -14.397865, z = 0.490021, h = 268.182465, width = 2.0 },
@@ -715,7 +713,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Office Big"] = {  --Offset Done
+    ["Office Big"] = {  
         label = "Office Big",
         hash = `shell_officebig`,
         doorOffset = { x = -12.479675, y = 2.942459, z = 0.388428, h = 347.092407, width = 2.0 },
@@ -731,7 +729,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Barber"] = {  -- Offset Set
+    ["Barber"] = {  
         label = "Barber",
         hash = `shell_barber`,
         doorOffset = { x = 1.619507, y = 5.448441, z = 0.547150, h = 352.416687, width = 2.0 },
@@ -747,7 +745,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Gunstore"] = { --Offset Done
+    ["Gunstore"] = { 
         label = "Gunstore",
         hash = `shell_gunstore`,
         doorOffset = { x = -3.822266, y = 4.547615, z = 0.226540, h = 84.654144, width = 2.0 },
@@ -779,7 +777,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Warehouse 2"] = { -- Offset Done
+    ["Warehouse 2"] = { 
         label = "Warehouse 2",
         hash = `shell_warehouse2`,
         doorOffset = { x = -12.605469, y = 5.650505, z = -1.249057, h = 92.038658, width = 2.0 },
@@ -795,7 +793,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Warehouse 3"] = { -- Offset Done
+    ["Warehouse 3"] = { 
         label = "Warehouse 3",
         hash = `shell_warehouse3`,
         doorOffset = { x = 2.615845, y = -1.639626, z = 0.032785, h = 265.172577, width = 2.0 },
@@ -811,7 +809,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Container 2"] = {  -- Offset Done
+    ["Container 2"] = {  
         label = "Container 2",
         hash = `container2_shell`,
         doorOffset = { x = -0.055847, y = -5.738403, z = 0.203583, h = 182.422287, width = 2.0 },
@@ -827,7 +825,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Stash 1"] = { -- Offset Done
+    ["Furnised Stash 1"] = { 
         label = "Furnised Stash 1",
         hash = `stashhouse1_shell`,
         doorOffset = { x = 21.876343, y = -0.494499, z = -1.060875, h = 269.420013, width = 2.0 },
@@ -843,7 +841,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Stash 2"] = { -- Offset Done
+    ["Furnised Stash 2"] = { 
         label = "Furnised Stash 2",
         hash = `stashhouse3_shell`,
         doorOffset = { x = -0.069702, y = 5.556145, z = 1.001724, h = 1.231537, width = 2.0 },
@@ -859,7 +857,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Motel"] = {  -- Offset Done
+    ["Furnised Motel"] = {  
         label = "Furnised Motel",
         hash = `furnitured_motel`,
         doorOffset = { x = -1.582336, y = -4.000572, z = 0.350227, h = 178.740875, width = 2.0 },
@@ -875,7 +873,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Mansion"] = { -- Offset Done
+    ["Mansion"] = { 
         label = "Mansion",
         hash = `k4_mansion_shell`,
         doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
@@ -891,7 +889,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Mansion 2"] = { -- Offset Done
+    ["Mansion 2"] = { 
         label = "Mansion 2",
         hash = `k4_mansion2_shell`,
         doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
@@ -907,7 +905,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Mansion 3"] = { -- Offset Done
+    ["Mansion 3"] = { 
         label = "Mansion 3",
         hash = `k4_mansion3_shell`,
         doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
@@ -923,7 +921,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Default V2"] = { -- Offset Done
+    ["Default V2"] = { 
         label = "Default V2",
         hash = `default_housing1_k4mb1`,
         doorOffset = { x = -2.203308, y = -5.880142, z = 0.312798, h = 177.924591, width = 2.0 },
@@ -939,7 +937,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Default V2 2"] = { -- Offset Done
+    ["Default V2 2"] = { 
         label = "Default V2 2",
         hash = `default_housing2_k4mb1`,
         doorOffset = { x = -4.351929, y = 17.318459, z = 0.589027, h = 94.611198, width = 2.0 },
@@ -955,7 +953,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Default V2 3"] = { -- Offset Done
+    ["Default V2 3"] = { 
         label = "Default V2 3",
         hash = `default_housing3_k4mb1`,
         doorOffset = { x = -1.382263, y = -1.966370, z = 0.589027, h = 184.387848, width = 2.0 },
@@ -971,7 +969,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Default V2 4"] = { -- Offset Done
+    ["Default V2 4"] = { 
         label = "Default V2 4",
         hash = `default_housing4_k4mb1`,
         doorOffset = { x = 0.284485, y = -3.759293, z = 0.398003, h = 180.391235, width = 2.0 },
@@ -987,7 +985,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Default V2 5"] = { -- Offset Done
+    ["Default V2 5"] = { 
         label = "Default V2 5",
         hash = `default_housing5_k4mb1`,
         doorOffset = { x = 1.353271, y = -14.258728, z = 0.482475, h = 178.609268, width = 2.0 },
@@ -1211,7 +1209,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Vinewood House 2"] = { -- Offset Done
+    ["Vinewood House 2"] = { 
         label = "Vinewood House 2",
         hash = `vinewood_housing2_k4mb1`,
         doorOffset = { x = 1.57, y = 4.96, z = 2.63, h = 2.11, width = 2.0  },
@@ -1339,7 +1337,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Garage 2"] = { -- Offset Set.
+    ["Garage 2"] = { .
         label = "Garage 2",
         hash = `new_garages2_k4mb1`,
         doorOffset = { x = -3.909973, y =  0.217209, z = 0.369334, h = 95.791946, width = 2.0  },
@@ -1355,7 +1353,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Garage 3"] = { -- Offset Done
+    ["Garage 3"] = { 
         label = "Garage 3",
         hash = `new_garages3_k4mb1`,
         doorOffset = { x = -3.837524, y = -0.240242, z = 0.671257, h = 90.900597, width = 2.0 },
@@ -1371,7 +1369,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Garage 4"] = { -- Offset Done
+    ["Garage 4"] = { 
         label = "Garage 4",
         hash = `new_garages4_k4mb1`,
         doorOffset = { x = 8.928040, y = 1.422180, z = 0.240028, h = 272.177185, width = 2.0 },
@@ -1387,7 +1385,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Safehouse"] = { -- Offset Done
+    ["Safehouse"] = { 
         label = "Safehouse",
         hash = `safehouse_k4mb1`,
         doorOffset = { x = -5.219299, y = 0.992210, z = 0.422609, h = 90.287308, width = 2.0 },
@@ -1403,7 +1401,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Warehouse New"] = { -- Offset Done
+    ["Warehouse New"] = { 
         label = "Warehouse New",
         hash = `warehouse_k4mb1`,
         doorOffset = { x = 13.626404, y = -7.377777, z = 0.062355, h = 271.706299, width = 2.0 },
