@@ -11,7 +11,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 2. Copy the required shell info that you need into ps-housing/shared/config.lua, Around Line 117 under Config.Shells.
 
 ## Config Info
-```
+```lua
     ["Standard Motel"] = {
         label = "Standard Motel",
         hash = `standardmotel_shell`,
