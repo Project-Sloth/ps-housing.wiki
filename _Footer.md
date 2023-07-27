@@ -8,7 +8,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 ## Installation Instructions
 
 1. Make sure you have downloaded the shells from Keymaster and added them to your server resources.
-2. Copy the required shell info that you need into `ps-housing/shared/config.lua` (Around Line 117 under Config.Shells.
+2. Copy the required shell info that you need into `ps-housing/shared/config.lua` | Around Line 117 under Config.Shells.
 3. We have added some pictures to all the shells, it's up to you to change them.
 
 ## Config Info
