@@ -932,8 +932,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Stash 1"] = { 
-        label = "Furnised Stash 1",
+    ["Furnished Stash 1"] = { 
+        label = "Furnished Stash 1",
         hash = `stashhouse1_shell`,
         doorOffset = { x = 21.876343, y = -0.494499, z = -1.060875, h = 269.420013, width = 2.0 },
         stash = {
@@ -948,8 +948,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Stash 2"] = { 
-        label = "Furnised Stash 2",
+    ["Furnished Stash 2"] = { 
+        label = "Furnished Stash 2",
         hash = `stashhouse3_shell`,
         doorOffset = { x = -0.069702, y = 5.556145, z = 1.001724, h = 1.231537, width = 2.0 },
         stash = {
@@ -966,8 +966,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 
     -- Furnished Housing Shells https://www.k4mb1maps.com/package/4672272
 
-    ["Furnised Low Apartment"] = {
-        label = "Furnised Low Apartment",
+    ["Furnished Low Apartment"] = {
+        label = "Furnished Low Apartment",
         hash = `furnitured_lowapart`,
         doorOffset = { x = 4.987915, y = -1.297272, z = 0.644341, h = 182.231705, width = 2.0 },
         stash = {
@@ -982,8 +982,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Motel"] = {  
-        label = "Furnised Motel",
+    ["Furnished Motel"] = {  
+        label = "Furnished Motel",
         hash = `furnitured_motel`,
         doorOffset = { x = -1.582336, y = -4.000572, z = 0.350227, h = 178.740875, width = 2.0 },
         stash = {
@@ -1000,8 +1000,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 
     -- Furnished Motel Shells  https://www.k4mb1maps.com/package/4672296
 
-    ["Furnised Motel Classic"] = { 
-        label = "Furnised Motel Classic",
+    ["Furnished Motel Classic"] = { 
+        label = "Furnished Motel Classic",
         hash = `classicmotel_shell`,
         doorOffset = { x = 0.110229, y = -3.621178, z = 0.927431, h = 176.643326, width = 2.0 },
         stash = {
@@ -1016,8 +1016,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Motel Highend"] = { 
-        label = "Furnised Motel Highend",
+    ["Furnished Motel Highend"] = { 
+        label = "Furnished Motel Highend",
         hash = `highendmotel_shell`,
         doorOffset = { x = 3.166016, y = 3.437752, z = 1.511177, h = 359.003723, width = 2.0 },
         stash = {
@@ -1034,8 +1034,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 
     -- Furnished Modern Hotels https://www.k4mb1maps.com/package/4672290
 
-    ["Furnised Motel Modern 2"] = { 
-        label = "Furnised Motel Modern 2",
+    ["Furnished Motel Modern 2"] = { 
+        label = "Furnished Motel Modern 2",
         hash = `modernhotel2_shell`,
         doorOffset = { x = 4.915161, y = 4.373589, z = -0.811356, h = 356.947540, width = 2.0 },
         stash = {
@@ -1050,8 +1050,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Motel Modern 3"] = { 
-        label = "Furnised Motel Modern 3",
+    ["Furnished Motel Modern 3"] = { 
+        label = "Furnished Motel Modern 3",
         hash = `modernhotel3_shell`,
         doorOffset = { x = 4.915161, y = 4.373589, z = -0.811356, h = 356.947540, width = 2.0 },
         stash = {
@@ -1974,8 +1974,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 
     -- Furnished Offices
 
-    ["Furnised Office 1"] = {
-        label = "Furnised Office 1",
+    ["Furnished Office 1"] = {
+        label = "Furnished Office 1",
         hash = `k4mb1_furnishedoffice1_shell`,
         doorOffset = { x = 3.719788, y = -2.079552, z = 0.209363, h = 280.910675, width = 2.0 },
         stash = {
@@ -1990,8 +1990,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Office 2"] = {
-        label = "Furnised Office 2",
+    ["Furnished Office 2"] = {
+        label = "Furnished Office 2",
         hash = `k4mb1_furnishedoffice2_shell`,
         doorOffset = { x = 4.511353, y = 3.777588, z = 0.236115, h = 0.092184, width = 2.0 },
         stash = {
@@ -2006,8 +2006,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Office 3"] = {
-        label = "Furnised Office 3",
+    ["Furnished Office 3"] = {
+        label = "Furnished Office 3",
         hash = `k4mb1_furnishedoffice3_shell`,
         doorOffset = { x = -0.394165, y = -0.269791, z = 0.284723, h = 271.696899, width = 2.0 },
         stash = {
@@ -2022,8 +2022,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Office 4"] = {
-        label = "Furnised Office 4",
+    ["Furnished Office 4"] = {
+        label = "Furnished Office 4",
         hash = `k4mb1_furnishedoffice4_shell`,
         doorOffset = { x = 8.910767, y = -2.257172, z = -0.50, h = 271.956726, width = 2.0 },
         stash = {
@@ -2038,8 +2038,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    ["Furnised Office 5"] = {
-        label = "Furnised Office 5",
+    ["Furnished Office 5"] = {
+        label = "Furnished Office 5",
         hash = `k4mb1_furnishedoffice5_shell`,
         doorOffset = { x = 0.082825, y = -14.847366, z = -2.064041, h = 176.828186, width = 2.0 },
         stash = {
@@ -2144,10 +2144,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         },
     },
 
-    -- Furnised House
+    -- Furnished House
 
-    ["Furnised New House"] = {
-        label = "Furnised New House",
+    ["Furnished New House"] = {
+        label = "Furnished New House",
         hash = `kambi_furnishedhouse1`,
         doorOffset = { x = -0.752930, y = -2.258316, z = 0.990021, h = 91.935936, width = 2.0 },
         stash = {
