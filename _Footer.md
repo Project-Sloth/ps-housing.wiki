@@ -3,7 +3,7 @@
 
 We currently support all 124 shells from K4MB1 and have preconfigured the offsets for our housing script!
 ### Contributor
-- [ComplexZA](github.com/complexza)
+> [ComplexZA](github.com/complexza)
 
 ## Installation Instructions
 
