@@ -1563,7 +1563,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Vinewood House 1"] = { 
         label = "Vinewood House 1",
         hash = `vinewood_housing1_k4mb1`,
-        doorOffset = { x = 11.86, y = -2.73, z = 3.96, h = 2.11, width = 2.0  },
+        doorOffset = { x = 11.11, y = -2.74, z = -1.96, h = 2.11, width = 2.0  },
         stash = {
             maxweight = 10000,
             slots = 12,
