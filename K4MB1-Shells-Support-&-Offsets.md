@@ -12,13 +12,15 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 ## Config
 
 ```lua
+-- Shells provided by K4MB1 https://www.k4mb1maps.com/
+Config.Shells = {
     ["Standard Motel"] = { 
         label = "Standard Motel",
         hash = `standardmotel_shell`,
-        doorOffset = { x = -0.375671, y = -2.384308, z = -2.546356, h = 93.725662, width = 2.0 },
+        doorOffset = { x = -0.37, y = -2.38, z = 0.54, h = 93.7, width = 2.0 },
         stash = {
-            maxweight = 100000, 
-            slots = 12,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -33,8 +35,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `modernhotel_shell`,
         doorOffset = { x = 4.98, y = 4.35, z = 0.0, h = 179.79, width = 2.0 },
         stash = {
-            maxweight = 150000, 
-            slots = 20,
+            maxweight = 80000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -53,8 +55,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `furnitured_midapart`,
         doorOffset = { x = 1.44, y = -10.25, z = 0.0, h = 0.0, width = 1.5  },
         stash = {
-            maxweight = 200000, 
-            slots = 25,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -89,8 +91,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_v16mid`,
         doorOffset = { x = 1.34, y = -14.36, z = -0.5, h = 354.08, width = 1.5  },
         stash = {
-            maxweight = 200000, 
-            slots = 25,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -121,8 +123,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_v16low`,
         doorOffset = { x = 4.69, y = -6.5, z = -1.0, h = 358.50, width = 1.5  },
         stash = {
-            maxweight = 200000, 
-            slots = 25,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -145,8 +147,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_garagem`,
         doorOffset = { x = 14.0, y = 1.7, z = -0.76, h = 88.49, width = 2.0  },
         stash = {
-            maxweight = 500000, 
-            slots = 50,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -165,7 +167,7 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_office1`,
         doorOffset = { x = 1.2, y = 4.90, z = -0.73, h = 180.0, width = 2.0  },
         stash = {
-            maxweight = 250000, 
+            maxweight = 8000000, 
             slots = 30,
         },
         imgs = {
@@ -185,8 +187,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_store1`,
         doorOffset = { x = -2.69, y = -4.56, z = -0.62, h = 1.91, width = 2.0  },
         stash = {
-            maxweight = 500000, 
-            slots = 50,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -205,8 +207,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_warehouse1`,
         doorOffset = { x = -8.96, y = 0.11, z = -0.95, h = 270.64, width = 2.0  },
         stash = {
-            maxweight = 1000000, 
-            slots = 100,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -225,8 +227,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `container_shell`,
         doorOffset = { x = 0.05, y = -5.7, z = -0.22, h = 1.7, width = 2.2  },
         stash = {
-            maxweight = 500000, 
-            slots = 100,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -241,8 +243,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_michael`,
         doorOffset = { x = -9.6, y = 5.63, z = -4.07, h = 268.55, width = 2.0  },
         stash = {
-            maxweight = 300000, 
-            slots = 50,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -289,8 +291,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_frankaunt`,
         doorOffset = { x = -0.34, y = -5.97, z = -0.57, h = 357.23, width = 2.0  },
         stash = {
-            maxweight = 200000, 
-            slots = 50,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -329,8 +331,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_ranch`,
         doorOffset = { x = -1.23, y = -5.54, z = -1.1, h = 272.21, width = 2.0  },
         stash = {
-            maxweight = 500000, 
-            slots = 50,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -361,8 +363,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_lester`,
         doorOffset = { x = -1.61, y = -6.02, z = -0.37, h = 357.7, width = 2.0  },
         stash = {
-            maxweight = 15000, 
-            slots = 20,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -385,8 +387,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_trevor`,
         doorOffset = { x = 0.2, y = -3.82, z = -0.41, h = 358.4, width = 2.0  },
         stash = {
-            maxweight = 10000, 
-            slots = 12,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -421,8 +423,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_trailer`,
         doorOffset = { x = -1.27, y = -2.08, z = -0.48, h = 358.84, width = 2.0  },
         stash = {
-            maxweight = 10000, 
-            slots = 12,
+            maxweight = 8000000, 
+            slots = 120,
         },
         imgs = {
             {
@@ -447,8 +449,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_medium2`,
         doorOffset = { x = 6.054199, y = 0.382324, z = 0.33, h = 183.214432, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -463,8 +465,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_medium3`,
         doorOffset = { x = -2.531494, y = 7.683968, z = 1.199226, h = 9.501015, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -481,8 +483,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_banham`,
         doorOffset = { x = -3.309204, y = -1.633553, z = 1.546971, h = 273.254150, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -497,8 +499,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_westons`,
         doorOffset = { x = 4.260498, y = 10.597954, z = 1.359489, h = 355.482849, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -513,8 +515,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_westons2`,
         doorOffset = { x = -1.785950, y = 10.628555, z = 1.359482, h =357.443848, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -531,8 +533,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `classichouse_shell`,
         doorOffset = { x = 4.673340, y = -2.040459, z = -2.374672, h = 267.887787, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -547,8 +549,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `classichouse2_shell`,
         doorOffset = { x = 4.774292, y = -2.059242, z = -2.374664, h = 271.965576, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -563,8 +565,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `classichouse3_shell`,
         doorOffset = { x = 4.698425, y = -2.107468, z = -2.374580, h = 274.642731, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -581,8 +583,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_apartment1`,
         doorOffset = { x = -2.065613, y = 9.043091, z = 4.212166, h = 9.205745, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -597,8 +599,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_apartment2`,
         doorOffset = { x = -2.120056, y = 9.027351, z = 4.212135, h = 358.497131, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -613,8 +615,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_apartment3`,
         doorOffset = { x = 11.797729, y = 4.479141, z = 4.019722, h = 298.838257, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -631,8 +633,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_highend`,
         doorOffset = { x = -22.304382, y = -0.381943, z = 8.217484, h = 90.820076, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -647,8 +649,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_highendv2`,
         doorOffset = { x = -10.422729, y = 1.049477, z = 2.554939, h = 89.392380, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -665,8 +667,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `stashhouse_shell`,
         doorOffset = { x = 21.884460, y = -0.477188, z = -0.860867, h = 265.865234, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -681,8 +683,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `stashhouse2_shell`,
         doorOffset = { x = -1.904419, y = 2.107719, z = 0.001724, h = 90.334167, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -699,8 +701,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_garages`,
         doorOffset = { x = 5.884705, y = 3.771614, z = 0.890028, h = 358.834900, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -715,8 +717,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_garagel`,
         doorOffset = { x = 13.139648, y = -14.397865, z = 0.490021, h = 268.182465, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -733,8 +735,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_officebig`,
         doorOffset = { x = -12.479675, y = 2.942459, z = 0.388428, h = 347.092407, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -749,8 +751,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_office2`,
         doorOffset = { x = 3.640808, y = -1.798042, z = -0.064388, h = 272.434692, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -767,8 +769,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_barber`,
         doorOffset = { x = 1.619507, y = 5.448441, z = 0.547150, h = 352.416687, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -783,8 +785,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_gunstore`,
         doorOffset = { x = -3.822266, y = 4.547615, z = 0.226540, h = 84.654144, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -799,8 +801,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_store2`,
         doorOffset = { x = -0.754944, y = -5.073349, z = 0.03311, h = 183.253403, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -815,8 +817,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_store3`,
         doorOffset = { x = -0.088440, y = -7.873283, z = -0.291031, h = 181.573059, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -833,8 +835,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_warehouse2`,
         doorOffset = { x = -12.605469, y = 5.650505, z = -1.249057, h = 92.038658, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -849,8 +851,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_warehouse3`,
         doorOffset = { x = 2.615845, y = -1.639626, z = 0.032785, h = 265.172577, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -867,8 +869,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4coke_shell`,
         doorOffset = { x = -11.034729, y = -2.585449, z = 1.084032, h = 84.567940, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -883,8 +885,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4meth_shell`,
         doorOffset = { x = -11.056274, y = -2.391937, z = 1.033997, h = 95.467041, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -899,8 +901,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4weed_shell`,
         doorOffset = { x = -11.056274, y = -2.391937, z = 1.033997, h = 95.467041, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -917,8 +919,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `container2_shell`,
         doorOffset = { x = -0.055847, y = -5.738403, z = 0.203583, h = 182.422287, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -933,8 +935,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `stashhouse1_shell`,
         doorOffset = { x = 21.876343, y = -0.494499, z = -1.060875, h = 269.420013, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -949,8 +951,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `stashhouse3_shell`,
         doorOffset = { x = -0.069702, y = 5.556145, z = 1.001724, h = 1.231537, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -967,8 +969,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `furnitured_lowapart`,
         doorOffset = { x = 4.987915, y = -1.297272, z = 0.644341, h = 182.231705, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -983,8 +985,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `furnitured_motel`,
         doorOffset = { x = -1.582336, y = -4.000572, z = 0.350227, h = 178.740875, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1001,8 +1003,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `classicmotel_shell`,
         doorOffset = { x = 0.110229, y = -3.621178, z = 0.927431, h = 176.643326, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1017,8 +1019,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `highendmotel_shell`,
         doorOffset = { x = 3.166016, y = 3.437752, z = 1.511177, h = 359.003723, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1035,8 +1037,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `modernhotel2_shell`,
         doorOffset = { x = 4.915161, y = 4.373589, z = -0.811356, h = 356.947540, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1051,8 +1053,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `modernhotel3_shell`,
         doorOffset = { x = 4.915161, y = 4.373589, z = -0.811356, h = 356.947540, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1069,8 +1071,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_coke1`,
         doorOffset = { x = -6.202942, y = 8.675499, z = -0.948524, h = 3.513277, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1085,8 +1087,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_coke2`,
         doorOffset = { x = -6.202942, y = 8.675499, z = -0.948524, h = 3.513277, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1101,8 +1103,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_weed`,
         doorOffset = { x = 17.723694, y = 11.703583, z = -1.086952, h = 266.951019, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1117,8 +1119,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `shell_weed2`,
         doorOffset = { x = 17.723694, y = 11.703583, z = -1.086952, h = 266.951019, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1135,8 +1137,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_mansion_shell`,
         doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1151,8 +1153,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_mansion2_shell`,
         doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1167,8 +1169,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_mansion3_shell`,
         doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1185,8 +1187,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_hotel1_shell`,
         doorOffset = { x = 5.050293, y = 4.302322, z = 0.204382, h = 12.632211, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1201,8 +1203,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_hotel2_shell`,
         doorOffset = { x = 5.050293, y = 4.302322, z = 0.204382, h = 12.632211, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1217,8 +1219,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_hotel3_shell`,
         doorOffset = { x = 5.050293, y = 4.302322, z = 0.204382, h = 12.632211, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1235,8 +1237,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_motel1_shell`,
         doorOffset = { x = -0.387939, y = -2.442581, z = 0.546417, h = 92.286362, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1251,8 +1253,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_motel2_shell`,
         doorOffset = { x = 0.098450, y = -3.660027, z = 0.327438, h = 169.217407, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1267,8 +1269,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4_motel3_shell`,
         doorOffset = { x = 3.088074, y = 3.410507, z = 0.311147, h = 7.086909, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1285,8 +1287,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `default_housing1_k4mb1`,
         doorOffset = { x = -2.203308, y = -5.880142, z = 0.312798, h = 177.924591, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1301,8 +1303,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `default_housing2_k4mb1`,
         doorOffset = { x = -4.351929, y = 17.318459, z = 0.589027, h = 94.611198, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1317,8 +1319,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `default_housing3_k4mb1`,
         doorOffset = { x = -1.382263, y = -1.966370, z = 0.589027, h = 184.387848, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1333,8 +1335,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `default_housing4_k4mb1`,
         doorOffset = { x = 0.284485, y = -3.759293, z = 0.398003, h = 180.391235, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1349,8 +1351,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `default_housing5_k4mb1`,
         doorOffset = { x = 1.353271, y = -14.258728, z = 0.482475, h = 178.609268, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1365,8 +1367,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `default_housing6_k4mb1`,
         doorOffset = { x = 4.75, y = -6.49, z = 1.03, h = 359.60, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1383,8 +1385,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `deluxe_housing1_k4mb1`,
         doorOffset = { x = -22.28, y = -0.45, z = 7.26, h = 268.97, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1399,8 +1401,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `deluxe_housing2_k4mb1`,
         doorOffset = { x = -10.30, y = 0.87, z = 6.55, h = 274.91, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1413,10 +1415,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Default V2 Deluxe 3"] = { 
         label = "Default V2 Deluxe 3",
         hash = `deluxe_housing3_k4mb1`,
-        doorOffset = { x = -9.37, y = 5.66, z = 1.08, h = 270.04, width = 2.0  },
+        doorOffset = { x = -9.672974, y = 5.737175, z = -3.981743, h = 95.819107, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1431,10 +1433,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Default V2 Highend 1"] = { 
         label = "Default V2 Highend 1",
         hash = `highend_housing1_k4mb1`,
-        doorOffset = { x = -2.22, y = 9.02, z = 8.69, h = 182.64, width = 2.0  },
+        doorOffset = { x = -2.114929, y = 8.945372, z = 4.212143, h = 0.485247, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1449,8 +1451,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `highend_housing2_k4mb1`,
         doorOffset = { x = -2.22, y = 9.02, z = 3.69, h = 171.95, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1465,8 +1467,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `highend_housing3_k4mb1`,
         doorOffset = { x = 11.48, y = 4.50, z = 2.42, h = 128.15, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1481,10 +1483,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Default V2 Medium 1"] = { 
         label = "Default V2 Medium 1",
         hash = `medium_housing1_k4mb1`,
-        doorOffset = { x = -0.24, y = -5.66, z = 1.71, h = 1.5, width = 2.0  },
+        doorOffset = { x = -0.218689, y = -5.909744, z = 0.01, h = 181.201706, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1499,8 +1501,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `medium_housing2_k4mb1`,
         doorOffset = { x = 6.04, y = 0.34, z = 1.03, h = 357.99, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1513,10 +1515,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Default V2 Modern 1"] = { 
         label = "Default V2 Modern 1",
         hash = `modern_housing1_k4mb1`,
-        doorOffset = { x = 4.29, y = 10.52, z = 6.30, h = 178.92, width = 2.0  },
+        doorOffset = { x = 4.29, y = 10.52, z = 2.30, h = 178.92, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1529,10 +1531,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Default V2 Modern 2"] = { 
         label = "Default V2 Modern 2",
         hash = `modern_housing2_k4mb1`,
-        doorOffset = { x = -1.76, y = 10.37, z = 6.30, h = 184.71, width = 2.0  },
+        doorOffset = { x = -1.83, y = 10.53, z = 2.30, h = 357.50, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1545,10 +1547,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Default V2 Modern 3"] = { 
         label = "Default V2 Modern 3",
         hash = `modern_housing3_k4mb1`,
-        doorOffset = { x = -3.39, y = -1.45, z = 5.65, h = 90.77, width = 2.0  },
+        doorOffset = { x = -3.39, y = -1.45, z = 4.65, h = 90.77, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1563,10 +1565,10 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
     ["Vinewood House 1"] = { 
         label = "Vinewood House 1",
         hash = `vinewood_housing1_k4mb1`,
-        doorOffset = { x = 11.11, y = -2.74, z = -1.96, h = 2.11, width = 2.0  },
+        doorOffset = { x = 11.113953, y = -2.744141, z = -1.96, h = 2.11, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1581,8 +1583,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `vinewood_housing2_k4mb1`,
         doorOffset = { x = 1.57, y = 4.96, z = 2.63, h = 2.11, width = 2.0  },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1597,8 +1599,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `vinewood_housing3_k4mb1`,
         doorOffset = { x = 3.376343, y = 7.023643, z = -1.314102, h = 358.111084, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1615,8 +1617,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `gunworkshop_k4mb1`,
         doorOffset = { x = 0.192078, y = 4.834053, z = 0.04474, h = 13.497379, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1631,8 +1633,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `luxury_housing1_k4mb1`,
         doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1647,8 +1649,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `luxury_housing2_k4mb1`,
         doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1663,8 +1665,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `luxury_housing3_k4mb1`,
         doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1679,8 +1681,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `luxury_housing4_k4mb1`,
         doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1695,8 +1697,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `manor_housing1_k4mb1`,
         doorOffset = { x = 6.998413, y = -9.082809, z = -4.461197, h = 171.419128, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1711,8 +1713,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `new_garages1_k4mb1`,
         doorOffset = { x = -0.074097, y = 14.418221, z = 0.227368, h = 4.358186, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1727,8 +1729,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `new_garages2_k4mb1`,
         doorOffset = { x = -3.840881, y = 0.061546, z = 0.271158, h = 93.910896, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1743,8 +1745,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `new_garages3_k4mb1`,
         doorOffset = { x = -3.840881, y = 0.061546, z = 0.271158, h = 93.910896, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1759,8 +1761,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `new_garages4_k4mb1`,
         doorOffset = { x = 8.864685, y = 1.396446, z = 0.240021, h = 257.749420, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1775,8 +1777,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `safehouse_k4mb1`,
         doorOffset = { x = -5.219299, y = 0.992210, z = 0.422609, h = 90.287308, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1791,8 +1793,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `warehouse_k4mb1`,
         doorOffset = { x = 13.626404, y = -7.377777, z = 0.062355, h = 271.706299, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1809,8 +1811,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_basement1_shell`,
         doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1825,8 +1827,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_basement2_shell`,
         doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1841,8 +1843,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_basement3_shell`,
         doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1857,8 +1859,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_basement4_shell`,
         doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1873,8 +1875,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_basement5_shell`,
         doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1891,8 +1893,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_casinohotel_shell`,
         doorOffset = { x = -3.187805, y = 0.033974, z = 0.269237, h = 89.810524, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1909,8 +1911,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_house1_shell`,
         doorOffset = { x = -3.067688, y = -4.681236, z = 0.251027, h = 175.452164, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1925,8 +1927,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_house2_shell`,
         doorOffset = { x = -8.668701, y = 1.073402, z = -2.66641, h = 91.663055, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1941,8 +1943,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_house3_shell`,
         doorOffset = { x = 8.915161, y = -7.808540, z = -2.778366, h = 179.078522, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1957,8 +1959,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_house4_shell`,
         doorOffset = { x = -2.266785, y = -2.810730, z = -0.477043, h = 172.800339, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1975,8 +1977,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_furnishedoffice1_shell`,
         doorOffset = { x = 3.719788, y = -2.079552, z = 0.209363, h = 280.910675, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -1991,8 +1993,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_furnishedoffice2_shell`,
         doorOffset = { x = 4.511353, y = 3.777588, z = 0.236115, h = 0.092184, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2007,8 +2009,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_furnishedoffice3_shell`,
         doorOffset = { x = -0.394165, y = -0.269791, z = 0.284723, h = 271.696899, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2023,8 +2025,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_furnishedoffice4_shell`,
         doorOffset = { x = 8.910767, y = -2.257172, z = -0.50, h = 271.956726, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2039,8 +2041,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_furnishedoffice5_shell`,
         doorOffset = { x = 0.082825, y = -14.847366, z = -2.064041, h = 176.828186, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2057,8 +2059,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_hoodhouse1_shell`,
         doorOffset = { x = -2.302673, y = -7.549805, z = 0.990021, h = 273.597229, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2075,8 +2077,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_laundry_shell`,
         doorOffset = { x = -9.774292, y = 6.686043, z = -2.103569, h = 0.829192, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2093,8 +2095,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_palhouse1_shell`,
         doorOffset = { x = -0.504944, y = 5.641617, z = -0.653427, h = 274.895630, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2111,8 +2113,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `k4mb1_sandyhouse1_shell`,
         doorOffset = { x = 1.784729, y = -4.900810, z = 0.204388, h = 185.714050, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2129,8 +2131,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `kambi_emptyhouse1`,
         doorOffset = { x = -0.754883, y = -2.407021, z = 1.690036, h = 89.197845, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2147,8 +2149,8 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
         hash = `kambi_furnishedhouse1`,
         doorOffset = { x = -0.752930, y = -2.258316, z = 0.990021, h = 91.935936, width = 2.0 },
         stash = {
-            maxweight = 10000,
-            slots = 12,
+            maxweight = 8000000,
+            slots = 120,
         },
         imgs = {
             {
@@ -2157,4 +2159,5 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
             },
         },
     },
+}
 ```
