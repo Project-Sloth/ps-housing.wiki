@@ -1,4 +1,4 @@
-<img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/44a0e01d9332015cca1db755d17271a1e2a257a8.png" alt="Max Creations" width="200"/>
+<img src="https://dunb17ur4ymx4.cloudfront.net/webstore/logos/4853979600b80fd2a32dbdbd6700252022421364.png" alt="Max Creations" width="200"/>
 
 We currently support all 16 shells from [Max Creations](https://discord.gg/WdWKuKVj82) and have preconfigured the offsets for our housing script!
 > Credits to [ComplexZA](https://www.github.com/complexza)
