@@ -1,6 +1,6 @@
 <img src="https://dunb17ur4ymx4.cloudfront.net/webstore/logos/4853979600b80fd2a32dbdbd6700252022421364.png" alt="Max Creations" width="200"/>
 
-We currently support all 16 shells from [Max Creations](https://discord.gg/WdWKuKVj82) and have preconfigured the offsets for our housing script!
+We currently support all 16 shells from [Max Creations](https://maxcreationsstore.tebex.io/) and have preconfigured the offsets for our housing script!
 > Credits to [ComplexZA](https://www.github.com/complexza)
 
 ## Installation Instructions
