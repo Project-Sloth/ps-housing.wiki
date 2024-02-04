@@ -3,13 +3,7 @@
 We currently support all 16 shells from [Max Creations](https://maxcreationsstore.tebex.io/) and have preconfigured the offsets for our housing script!
 > Credits to [ComplexZA](https://www.github.com/complexza)
 
-## Installation Instructions
-
-1. Make sure you have downloaded the shells from Keymaster and added them to your server resources.
-2. Copy the required shell info that you need into `ps-housing/shared/config.lua` | Around Line 117 under Config.Shells.
-
 ## Config
-
 ```lua
 Config.Shells = {
     -- Max Creations Shells
