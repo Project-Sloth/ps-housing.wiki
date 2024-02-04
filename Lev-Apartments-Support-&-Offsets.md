@@ -4,11 +4,6 @@ We currently support the Apartment Shells from Lev and have preconfigured the of
 > [Lev-Apartments](https://www.github.com/levdevlev/lev-apartments) \
 > Credits to [Lev](https://www.github.com/levdevlev) for the offsets & [ComplexZA](https://www.github.com/complexza) for setting up the wiki!
 
-## Installation Instructions
-
-1. Make sure you have downloaded the Apartment Shell from Lev's Github and added it to your server resources.
-2. Copy the required shell info that you need into `ps-housing/shared/config.lua` | Around Line 117 under Config.Shells.
-
 ## Config Info
 ```lua
 ["Lev Apartment"] = {
