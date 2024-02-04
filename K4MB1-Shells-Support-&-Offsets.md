@@ -4,20 +4,17 @@ We currently support all 124 shells from K4MB1 and have preconfigured the offset
 > Credits to [ComplexZA](https://www.github.com/complexza)
 
 ## Installation Instructions
-
 1. Make sure you have downloaded the shells from Keymaster and added them to your server resources.
 2. Copy the required shell info that you need into `ps-housing/shared/config.lua` | Around Line 117 under Config.Shells.
 3. We have added some pictures to all the shells, it's up to you to change them.
 
 ## Config
-
 ```lua
--- Shells provided by K4MB1 https://www.k4mb1maps.com/
 Config.Shells = {
     ["Standard Motel"] = { 
         label = "Standard Motel",
         hash = `standardmotel_shell`,
-        doorOffset = { x = -0.37, y = -2.38, z = 0.54, h = 93.7, width = 2.0 },
+        doorOffset = { x = -0.45, y = -2.41, z = -0.56, h = 92.63, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -33,7 +30,7 @@ Config.Shells = {
     ["Modern Hotel"] = { 
         label = "Modern Hotel",
         hash = `modernhotel_shell`,
-        doorOffset = { x = 4.98, y = 4.35, z = 0.0, h = 179.79, width = 2.0 },
+        doorOffset = { x = 5.02, y = 4.34, z = -0.82, h = 0.79, width = 2.0 },
         stash = {
             maxweight = 80000000, 
             slots = 120,
@@ -53,7 +50,7 @@ Config.Shells = {
     ["Apartment Furnished"] = { 
         label = "Apartment Furnished",
         hash = `furnitured_midapart`,
-        doorOffset = { x = 1.44, y = -10.25, z = 0.0, h = 0.0, width = 1.5  },
+        doorOffset = { x = 1.37, y = -10.26, z = -0.52, h = 179.21, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -89,7 +86,7 @@ Config.Shells = {
     ["Apartment Unfurnished"] = { 
         label = "Apartment Unfurnished",
         hash = `shell_v16mid`,
-        doorOffset = { x = 1.34, y = -14.36, z = -0.5, h = 354.08, width = 1.5  },
+        doorOffset = { x = 1.47, y = -14.26, z = -0.49, h = 176.43, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -121,7 +118,7 @@ Config.Shells = {
     ["Apartment 2 Unfurnished"] = { 
         label = "Apartment 2 Unfurnished",
         hash = `shell_v16low`,
-        doorOffset = { x = 4.69, y = -6.5, z = -1.0, h = 358.50, width = 1.5  },
+        doorOffset = { x = -1.42, y = -0.11, z = 0.35, h = 181.35, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -145,7 +142,7 @@ Config.Shells = {
     ["Garage"] = { 
         label = "Garage",
         hash = `shell_garagem`,
-        doorOffset = { x = 14.0, y = 1.7, z = -0.76, h = 88.49, width = 2.0  },
+        doorOffset = { x = 13.95, y = 1.62, z = -0.75, h = 267.33, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -165,7 +162,7 @@ Config.Shells = {
     ["Office"] = { 
         label = "Office",
         hash = `shell_office1`,
-        doorOffset = { x = 1.2, y = 4.90, z = -0.73, h = 180.0, width = 2.0  },
+        doorOffset = { x = 1.25, y = 5.06, z = -0.73, h = 1.63, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 30,
@@ -185,7 +182,7 @@ Config.Shells = {
     ["Store"] = { 
         label = "Store",
         hash = `shell_store1`,
-        doorOffset = { x = -2.69, y = -4.56, z = -0.62, h = 1.91, width = 2.0  },
+        doorOffset = { x = -2.69, y = 4.63, z = -0.62, h = 358.96, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -205,7 +202,7 @@ Config.Shells = {
     ["Warehouse"] = {
         label = "Warehouse",
         hash = `shell_warehouse1`,
-        doorOffset = { x = -8.96, y = 0.11, z = -0.95, h = 270.64, width = 2.0  },
+        doorOffset = { x = -8.94, y = 0.14, z = -0.95, h = 91.18, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -225,7 +222,7 @@ Config.Shells = {
     ["Container"] = {
         label = "Container",
         hash = `container_shell`,
-        doorOffset = { x = 0.05, y = -5.7, z = -0.22, h = 1.7, width = 2.2  },
+        doorOffset = { x = 0.05, y = -5.72, z = -0.21, h = 181.28, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -241,7 +238,7 @@ Config.Shells = {
     ["2 Floor House"] = {
         label = "2 Floor House",
         hash = `shell_michael`,
-        doorOffset = { x = -9.6, y = 5.63, z = -4.07, h = 268.55, width = 2.0  },
+        doorOffset = { x = -9.74, y = 5.69, z = -3.99, h = 89.60, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -289,7 +286,7 @@ Config.Shells = {
     ["House 1"] = {
         label = "House 1",
         hash = `shell_frankaunt`,
-        doorOffset = { x = -0.34, y = -5.97, z = -0.57, h = 357.23, width = 2.0  },
+        doorOffset = { x = -0.43, y = 7.61, z = -0.57, h = 359.37, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -329,7 +326,7 @@ Config.Shells = {
     ["House 2"] = {
         label = "House 2",
         hash = `shell_ranch`,
-        doorOffset = { x = -1.23, y = -5.54, z = -1.1, h = 272.21, width = 2.0  },
+        doorOffset = { x = -1.25, y = -5.47, z = -1.10, h = 89.67, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -361,7 +358,7 @@ Config.Shells = {
     ["House 3"] = {
         label = "House 3",
         hash = `shell_lester`,
-        doorOffset = { x = -1.61, y = -6.02, z = -0.37, h = 357.7, width = 2.0  },
+        doorOffset = { x = -1.76, y = -0.68, z = -0.37, h = 88.03, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -385,7 +382,7 @@ Config.Shells = {
     ["House 4"] = {
         label = "House 4",
         hash = `shell_trevor`,
-        doorOffset = { x = 0.2, y = -3.82, z = -0.41, h = 358.4, width = 2.0  },
+        doorOffset = { x = 0.15, y = -3.84, z = -0.41, h = 180.31, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -421,7 +418,7 @@ Config.Shells = {
     ["Trailer"] = {
         label = "Trailer",
         hash = `shell_trailer`,
-        doorOffset = { x = -1.27, y = -2.08, z = -0.48, h = 358.84, width = 2.0  },
+        doorOffset = { x = -1.30, y = -2.04, z = -0.48, h = 180.68, width = 2.0 },
         stash = {
             maxweight = 8000000, 
             slots = 120,
@@ -447,7 +444,7 @@ Config.Shells = {
     ["Medium 2"] = { 
         label = "Medium 2",
         hash = `shell_medium2`,
-        doorOffset = { x = 6.054199, y = 0.382324, z = 0.33, h = 183.214432, width = 2.0  },
+        doorOffset = { x = 6.06, y = 0.30, z = -0.66, h = 181.74, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -463,7 +460,7 @@ Config.Shells = {
     ["Medium 3"] = {  
         label = "Medium 3",
         hash = `shell_medium3`,
-        doorOffset = { x = -2.531494, y = 7.683968, z = 1.199226, h = 9.501015, width = 2.0  },
+        doorOffset = { x = -2.47, y = 7.75, z = 1.19, h = 3.63, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -481,7 +478,7 @@ Config.Shells = {
     ["Banham"] = { 
         label = "Banham",
         hash = `shell_banham`,
-        doorOffset = { x = -3.309204, y = -1.633553, z = 1.546971, h = 273.254150, width = 2.0  },
+        doorOffset = { x = -3.29, y = -1.61, z = 1.24, h = 271.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -497,7 +494,7 @@ Config.Shells = {
     ["Westons"] = { 
         label = "Westons",
         hash = `shell_westons`,
-        doorOffset = { x = 4.260498, y = 10.597954, z = 1.359489, h = 355.482849, width = 2.0  },
+        doorOffset = { x = -1.29, y = -26.51, z = -2.43, h = 214.67, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -513,7 +510,7 @@ Config.Shells = {
     ["Westons 2"] = { 
         label = "Westons 2",
         hash = `shell_westons2`,
-        doorOffset = { x = -1.785950, y = 10.628555, z = 1.359482, h =357.443848, width = 2.0  },
+        doorOffset = { x = -1.78, y = 10.61, z = 1.35, h = 358.49, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -531,7 +528,7 @@ Config.Shells = {
     ["Classic House"] = { 
         label = "Classic House",
         hash = `classichouse_shell`,
-        doorOffset = { x = 4.673340, y = -2.040459, z = -2.374672, h = 267.887787, width = 2.0  },
+        doorOffset = { x = 4.75, y = -2.22, z = -3.38, h = 271.71, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -547,7 +544,7 @@ Config.Shells = {
     ["Classic House 2"] = { 
         label = "Classic House 2",
         hash = `classichouse2_shell`,
-        doorOffset = { x = 4.774292, y = -2.059242, z = -2.374664, h = 271.965576, width = 2.0 },
+        doorOffset = { x = 4.75, y = -2.16, z = -3.38, h = 271.81, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -563,7 +560,7 @@ Config.Shells = {
     ["Classic House 3"] = {  
         label = "Classic House 3",
         hash = `classichouse3_shell`,
-        doorOffset = { x = 4.698425, y = -2.107468, z = -2.374580, h = 274.642731, width = 2.0 },
+        doorOffset = { x = 4.77, y = -2.22, z = -3.38, h = 273.34, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -581,7 +578,7 @@ Config.Shells = {
     ["Highend House 1"] = { 
         label = "Highend House 1",
         hash = `shell_apartment1`,
-        doorOffset = { x = -2.065613, y = 9.043091, z = 4.212166, h = 9.205745, width = 2.0 },
+        doorOffset = { x = -2.17, y = 9.03, z = 3.20, h = 357.78, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -597,7 +594,7 @@ Config.Shells = {
     ["Highend House 2"] = { 
         label = "Highend House 2",
         hash = `shell_apartment2`,
-        doorOffset = { x = -2.120056, y = 9.027351, z = 4.212135, h = 358.497131, width = 2.0 },
+        doorOffset = { x = -2.17, y = 8.86, z = 3.20, h = 358.88, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -613,7 +610,7 @@ Config.Shells = {
     ["Highend House 3"] = { 
         label = "Highend House 3",
         hash = `shell_apartment3`,
-        doorOffset = { x = 11.797729, y = 4.479141, z = 4.019722, h = 298.838257, width = 2.0 },
+        doorOffset = { x = 11.75, y = 4.53, z = 2.01, h = 305.76, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -631,7 +628,7 @@ Config.Shells = {
     ["Deluxe House 1"] = { 
         label = "Deluxe House 1",
         hash = `shell_highend`,
-        doorOffset = { x = -22.304382, y = -0.381943, z = 8.217484, h = 90.820076, width = 2.0 },
+        doorOffset = { x = -22.38, y = -0.37, z = 7.21, h = 87.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -647,7 +644,7 @@ Config.Shells = {
     ["Deluxe House 2"] = {  
         label = "Deluxe House 2",
         hash = `shell_highendv2`,
-        doorOffset = { x = -10.422729, y = 1.049477, z = 2.554939, h = 89.392380, width = 2.0 },
+        doorOffset = { x = -10.46, y = 0.86, z = 1.93, h = 87.60, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -665,7 +662,7 @@ Config.Shells = {
     ["Stash House 1"] = {  
         label = "Stash House 1",
         hash = `stashhouse_shell`,
-        doorOffset = { x = 21.884460, y = -0.477188, z = -0.860867, h = 265.865234, width = 2.0 },
+        doorOffset = { x = 21.55, y = -0.49, z = -2.07, h = 271.78, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -681,7 +678,7 @@ Config.Shells = {
     ["Stash House 2"] = {  
         label = "Stash House 2",
         hash = `stashhouse2_shell`,
-        doorOffset = { x = -1.904419, y = 2.107719, z = 0.001724, h = 90.334167, width = 2.0 },
+        doorOffset = { x = -1.95, y = 2.24, z = -1.02, h = 92.12, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -699,7 +696,7 @@ Config.Shells = {
     ["Garage Low End"] = {  
         label = "Garage Low End",
         hash = `shell_garages`,
-        doorOffset = { x = 5.884705, y = 3.771614, z = 0.890028, h = 358.834900, width = 2.0 },
+        doorOffset = { x = 5.85, y = 3.85, z = -0.50, h = 359.85, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -715,7 +712,7 @@ Config.Shells = {
     ["Garage High End"] = { 
         label = "Garage High End",
         hash = `shell_garagel`,
-        doorOffset = { x = 13.139648, y = -14.397865, z = 0.490021, h = 268.182465, width = 2.0 },
+        doorOffset = { x = 13.15, y = -14.33, z = -1.00, h = 272.10, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -733,7 +730,7 @@ Config.Shells = {
     ["Office Big"] = {  
         label = "Office Big",
         hash = `shell_officebig`,
-        doorOffset = { x = -12.479675, y = 2.942459, z = 0.388428, h = 347.092407, width = 2.0 },
+        doorOffset = { x = 7.22, y = -10.00, z = -0.40, h = 188.04, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -749,7 +746,7 @@ Config.Shells = {
     ["Office 2"] = {
         label = "Office 2",
         hash = `shell_office2`,
-        doorOffset = { x = 3.640808, y = -1.798042, z = -0.064388, h = 272.434692, width = 2.0 },
+        doorOffset = { x = 3.61, y = -1.70, z = -0.87, h = 278.02, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -767,7 +764,7 @@ Config.Shells = {
     ["Barber"] = {  -- Offset Set
         label = "Barber",
         hash = `shell_barber`,
-        doorOffset = { x = 1.619507, y = 5.448441, z = 0.547150, h = 352.416687, width = 2.0 },
+        doorOffset = { x = 1.64, y = 5.38, z = -0.56, h = 359.27, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -783,7 +780,7 @@ Config.Shells = {
     ["Gunstore"] = { 
         label = "Gunstore",
         hash = `shell_gunstore`,
-        doorOffset = { x = -3.822266, y = 4.547615, z = 0.226540, h = 84.654144, width = 2.0 },
+        doorOffset = { x = -1.06, y = -5.35, z = -0.74, h = 178.81, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -799,7 +796,7 @@ Config.Shells = {
     ["Store 1"] = {
         label = "Store 1",
         hash = `shell_store2`,
-        doorOffset = { x = -0.754944, y = -5.073349, z = 0.03311, h = 183.253403, width = 2.0 },
+        doorOffset = { x = -0.79, y = -5.07, z = -1.15, h = 180.04, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -815,7 +812,7 @@ Config.Shells = {
     ["Store 2"] = { 
         label = "Store 2",
         hash = `shell_store3`,
-        doorOffset = { x = -0.088440, y = -7.873283, z = -0.291031, h = 181.573059, width = 2.0 },
+        doorOffset = { x = -0.04, y = -7.86, z = -0.30, h = 180.91, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -833,7 +830,7 @@ Config.Shells = {
     ["Warehouse 2"] = { 
         label = "Warehouse 2",
         hash = `shell_warehouse2`,
-        doorOffset = { x = -12.605469, y = 5.650505, z = -1.249057, h = 92.038658, width = 2.0 },
+        doorOffset = { x = -12.62, y = 5.59, z = -2.06, h = 89.70, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -849,7 +846,7 @@ Config.Shells = {
     ["Warehouse 3"] = { 
         label = "Warehouse 3",
         hash = `shell_warehouse3`,
-        doorOffset = { x = 2.615845, y = -1.639626, z = 0.032785, h = 265.172577, width = 2.0 },
+        doorOffset = { x = 2.59, y = -1.64, z = -0.94, h = 266.89, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -867,7 +864,7 @@ Config.Shells = {
     ["Coke Lab"] = { 
         label = "Coke Lab",
         hash = `k4coke_shell`,
-        doorOffset = { x = -11.034729, y = -2.585449, z = 1.084032, h = 84.567940, width = 2.0 },
+        doorOffset = { x = -11.05, y = -2.46, z = 0.01, h = 89.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -883,7 +880,7 @@ Config.Shells = {
     ["Meth Lab"] = { 
         label = "Meth Lab",
         hash = `k4meth_shell`,
-        doorOffset = { x = -11.056274, y = -2.391937, z = 1.033997, h = 95.467041, width = 2.0 },
+        doorOffset = { x = -11.05, y = -2.50, z = 0.01, h = 88.24, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -899,7 +896,7 @@ Config.Shells = {
     ["Weed Lab"] = {
         label = "Weed Lab",
         hash = `k4weed_shell`,
-        doorOffset = { x = -11.056274, y = -2.391937, z = 1.033997, h = 95.467041, width = 2.0 },
+        doorOffset = { x = -11.04, y = -2.51, z = 0.01, h = 84.65, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -917,7 +914,7 @@ Config.Shells = {
     ["Container 2"] = {  
         label = "Container 2",
         hash = `container2_shell`,
-        doorOffset = { x = -0.055847, y = -5.738403, z = 0.203583, h = 182.422287, width = 2.0 },
+        doorOffset = { x = 0.03, y = -5.64, z = -0.21, h = 178.36, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -933,7 +930,7 @@ Config.Shells = {
     ["Furnished Stash 1"] = { 
         label = "Furnished Stash 1",
         hash = `stashhouse1_shell`,
-        doorOffset = { x = 21.876343, y = -0.494499, z = -1.060875, h = 269.420013, width = 2.0 },
+        doorOffset = { x = 21.64, y = -0.51, z = -2.07, h = 273.90, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -949,7 +946,7 @@ Config.Shells = {
     ["Furnished Stash 2"] = { 
         label = "Furnished Stash 2",
         hash = `stashhouse3_shell`,
-        doorOffset = { x = -0.069702, y = 5.556145, z = 1.001724, h = 1.231537, width = 2.0 },
+        doorOffset = { x = -0.11, y = 5.60, z = -1.01, h = 0.07, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -967,7 +964,7 @@ Config.Shells = {
     ["Furnished Low Apartment"] = {
         label = "Furnished Low Apartment",
         hash = `furnitured_lowapart`,
-        doorOffset = { x = 4.987915, y = -1.297272, z = 0.644341, h = 182.231705, width = 2.0 },
+        doorOffset = { x = 4.96, y = -1.38, z = 0.35, h = 177.45, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -983,7 +980,7 @@ Config.Shells = {
     ["Furnished Motel"] = {  
         label = "Furnished Motel",
         hash = `furnitured_motel`,
-        doorOffset = { x = -1.582336, y = -4.000572, z = 0.350227, h = 178.740875, width = 2.0 },
+        doorOffset = { x = -1.59, y = -4.00, z = -0.36, h = 179.46, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1001,7 +998,7 @@ Config.Shells = {
     ["Furnished Motel Classic"] = { 
         label = "Furnished Motel Classic",
         hash = `classicmotel_shell`,
-        doorOffset = { x = 0.110229, y = -3.621178, z = 0.927431, h = 176.643326, width = 2.0 },
+        doorOffset = { x = 0.13, y = -3.70, z = -0.34, h = 178.81, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1017,7 +1014,7 @@ Config.Shells = {
     ["Furnished Motel Highend"] = { 
         label = "Furnished Motel Highend",
         hash = `highendmotel_shell`,
-        doorOffset = { x = 3.166016, y = 3.437752, z = 1.511177, h = 359.003723, width = 2.0 },
+        doorOffset = { x = 3.17, y = 3.49, z = -0.52, h = 358.51, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1035,7 +1032,7 @@ Config.Shells = {
     ["Furnished Motel Modern 2"] = { 
         label = "Furnished Motel Modern 2",
         hash = `modernhotel2_shell`,
-        doorOffset = { x = 4.915161, y = 4.373589, z = -0.811356, h = 356.947540, width = 2.0 },
+        doorOffset = { x = 4.99, y = 4.32, z = -0.82, h = 0.69, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1051,7 +1048,7 @@ Config.Shells = {
     ["Furnished Motel Modern 3"] = { 
         label = "Furnished Motel Modern 3",
         hash = `modernhotel3_shell`,
-        doorOffset = { x = 4.915161, y = 4.373589, z = -0.811356, h = 356.947540, width = 2.0 },
+        doorOffset = { x = 5.01, y = 4.38, z = -0.82, h = 0.43, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1069,7 +1066,7 @@ Config.Shells = {
     ["Coke Lab 2"] = {
         label = "Coke Lab 2",
         hash = `shell_coke1`,
-        doorOffset = { x = -6.202942, y = 8.675499, z = -0.948524, h = 3.513277, width = 2.0 },
+        doorOffset = { x = -6.22, y = 8.67, z = -0.96, h = 355.16, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1085,7 +1082,7 @@ Config.Shells = {
     ["Coke Lab 3"] = {
         label = "Coke Lab 3",
         hash = `shell_coke2`,
-        doorOffset = { x = -6.202942, y = 8.675499, z = -0.948524, h = 3.513277, width = 2.0 },
+        doorOffset = { x = -6.20, y = 8.60, z = -0.96, h = 1.60, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1101,7 +1098,7 @@ Config.Shells = {
     ["Weed Lab 2"] = {
         label = "Weed Lab 2",
         hash = `shell_weed`,
-        doorOffset = { x = 17.723694, y = 11.703583, z = -1.086952, h = 266.951019, width = 2.0 },
+        doorOffset = { x = 17.80, y = 11.73, z = -2.10, h = 271.13, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1117,7 +1114,23 @@ Config.Shells = {
     ["Weed Lab 3"] = {
         label = "Weed Lab 3",
         hash = `shell_weed2`,
-        doorOffset = { x = 17.723694, y = 11.703583, z = -1.086952, h = 266.951019, width = 2.0 },
+        doorOffset = { x = 17.84, y = 11.68, z = -2.10, h = 271.79, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/hgStpvb.jpeg",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Meth Lab 2"] = {
+        label = "Meth Lab 2",
+        hash = `shell_meth`,
+        doorOffset = { x = -6.29, y = 8.67, z = -0.96, h = 1.97, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1135,7 +1148,7 @@ Config.Shells = {
     ["Mansion"] = { 
         label = "Mansion",
         hash = `k4_mansion_shell`,
-        doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
+        doorOffset = { x = -0.21, y = -0.66, z = 1.01, h = 1.35, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1151,7 +1164,7 @@ Config.Shells = {
     ["Mansion 2"] = { 
         label = "Mansion 2",
         hash = `k4_mansion2_shell`,
-        doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
+        doorOffset = { x = -0.13, y = -0.59, z = 1.01, h = 2.28, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1167,7 +1180,7 @@ Config.Shells = {
     ["Mansion 3"] = { 
         label = "Mansion 3",
         hash = `k4_mansion3_shell`,
-        doorOffset = { x = -0.332092, y = -0.633469, z = 1.976494, h = 356.236053, width = 2.0 },
+        doorOffset = { x = -0.22, y = -0.60, z = 1.02, h = 359.46, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1185,7 +1198,7 @@ Config.Shells = {
     ["Empty Hotel"] = {
         label = "Empty Hotel",
         hash = `k4_hotel1_shell`,
-        doorOffset = { x = 5.050293, y = 4.302322, z = 0.204382, h = 12.632211, width = 2.0 },
+        doorOffset = { x = 5.01, y = 4.34, z = -0.81, h = 359.26, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1201,7 +1214,7 @@ Config.Shells = {
     ["Empty Hotel 2"] = {
         label = "Empty Hotel 2",
         hash = `k4_hotel2_shell`,
-        doorOffset = { x = 5.050293, y = 4.302322, z = 0.204382, h = 12.632211, width = 2.0 },
+        doorOffset = { x = 5.04, y = 4.33, z = -0.81, h = 2.85, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1217,7 +1230,7 @@ Config.Shells = {
     ["Empty Hotel 3"] = {
         label = "Empty Hotel 3",
         hash = `k4_hotel3_shell`,
-        doorOffset = { x = 5.050293, y = 4.302322, z = 0.204382, h = 12.632211, width = 2.0 },
+        doorOffset = { x = 5.01, y = 4.38, z = -0.81, h = 2.44, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1235,7 +1248,7 @@ Config.Shells = {
     ["Empty Motel 1"] = {
         label = "Empty Hotel 1",
         hash = `k4_motel1_shell`,
-        doorOffset = { x = -0.387939, y = -2.442581, z = 0.546417, h = 92.286362, width = 2.0 },
+        doorOffset = { x = -0.43, y = -2.41, z = -0.56, h = 89.08, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1251,7 +1264,7 @@ Config.Shells = {
     ["Empty Motel 2"] = {
         label = "Empty Hotel 2",
         hash = `k4_motel2_shell`,
-        doorOffset = { x = 0.098450, y = -3.660027, z = 0.327438, h = 169.217407, width = 2.0 },
+        doorOffset = { x = 0.10, y = -3.69, z = -0.34, h = 180.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1267,7 +1280,7 @@ Config.Shells = {
     ["Empty Motel 3"] = {
         label = "Empty Hotel 3",
         hash = `k4_motel3_shell`,
-        doorOffset = { x = 3.088074, y = 3.410507, z = 0.311147, h = 7.086909, width = 2.0 },
+        doorOffset = { x = 3.15, y = 3.42, z = -0.52, h = 354.97, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1285,7 +1298,7 @@ Config.Shells = {
     ["Default V2"] = { 
         label = "Default V2",
         hash = `default_housing1_k4mb1`,
-        doorOffset = { x = -2.203308, y = -5.880142, z = 0.312798, h = 177.924591, width = 2.0 },
+        doorOffset = { x = -2.10, y = -5.96, z = -0.32, h = 179.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1301,7 +1314,7 @@ Config.Shells = {
     ["Default V2 2"] = { 
         label = "Default V2 2",
         hash = `default_housing2_k4mb1`,
-        doorOffset = { x = -4.351929, y = 17.318459, z = 0.589027, h = 94.611198, width = 2.0 },
+        doorOffset = { x = -5.54, y = -5.14, z = -0.29, h = 90.24, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1317,7 +1330,7 @@ Config.Shells = {
     ["Default V2 3"] = { 
         label = "Default V2 3",
         hash = `default_housing3_k4mb1`,
-        doorOffset = { x = -1.382263, y = -1.966370, z = 0.589027, h = 184.387848, width = 2.0 },
+        doorOffset = { x = -1.44, y = -2.06, z = -0.48, h = 181.30, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1333,7 +1346,7 @@ Config.Shells = {
     ["Default V2 4"] = { 
         label = "Default V2 4",
         hash = `default_housing4_k4mb1`,
-        doorOffset = { x = 0.284485, y = -3.759293, z = 0.398003, h = 180.391235, width = 2.0 },
+        doorOffset = { x = 0.17, y = -3.84, z = -0.41, h = 180.72, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1349,7 +1362,7 @@ Config.Shells = {
     ["Default V2 5"] = { 
         label = "Default V2 5",
         hash = `default_housing5_k4mb1`,
-        doorOffset = { x = 1.353271, y = -14.258728, z = 0.482475, h = 178.609268, width = 2.0 },
+        doorOffset = { x = 1.41, y = -14.34, z = -0.49, h = 185.02, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1365,7 +1378,7 @@ Config.Shells = {
     ["Default V2 6"] = { 
         label = "Default V2 6",
         hash = `default_housing6_k4mb1`,
-        doorOffset = { x = 4.75, y = -6.49, z = 1.03, h = 359.60, width = 2.0  },
+        doorOffset = { x = -1.47, y = -0.17, z = 0.34, h = 185.02, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1383,7 +1396,7 @@ Config.Shells = {
     ["Default V2 Deluxe 1"] = { 
         label = "Default V2 Deluxe 1",
         hash = `deluxe_housing1_k4mb1`,
-        doorOffset = { x = -22.28, y = -0.45, z = 7.26, h = 268.97, width = 2.0  },
+        doorOffset = { x = -22.38, y = -0.40, z = 7.22, h = 94.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1399,7 +1412,7 @@ Config.Shells = {
     ["Default V2 Deluxe 2"] = { 
         label = "Default V2 Deluxe 2",
         hash = `deluxe_housing2_k4mb1`,
-        doorOffset = { x = -10.30, y = 0.87, z = 6.55, h = 274.91, width = 2.0  },
+        doorOffset = { x = -10.47, y = 0.88, z = 1.95, h = 89.34, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1415,7 +1428,7 @@ Config.Shells = {
     ["Default V2 Deluxe 3"] = { 
         label = "Default V2 Deluxe 3",
         hash = `deluxe_housing3_k4mb1`,
-        doorOffset = { x = -9.672974, y = 5.737175, z = -3.981743, h = 95.819107, width = 2.0 },
+        doorOffset = { x = -9.60, y = 5.70, z = -4.05, h = 91.71, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1433,7 +1446,7 @@ Config.Shells = {
     ["Default V2 Highend 1"] = { 
         label = "Default V2 Highend 1",
         hash = `highend_housing1_k4mb1`,
-        doorOffset = { x = -2.114929, y = 8.945372, z = 4.212143, h = 0.485247, width = 2.0 },
+        doorOffset = { x = -2.18, y = 8.98, z = 3.21, h = 0.13, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1449,7 +1462,7 @@ Config.Shells = {
     ["Default V2 Highend 2"] = { 
         label = "Default V2 Highend 2",
         hash = `highend_housing2_k4mb1`,
-        doorOffset = { x = -2.22, y = 9.02, z = 3.69, h = 171.95, width = 2.0  },
+        doorOffset = { x = -2.19, y = 9.04, z = 3.21, h = 1.21, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1465,7 +1478,7 @@ Config.Shells = {
     ["Default V2 Highend 3"] = { 
         label = "Default V2 Highend 3",
         hash = `highend_housing3_k4mb1`,
-        doorOffset = { x = 11.48, y = 4.50, z = 2.42, h = 128.15, width = 2.0  },
+        doorOffset = { x = 11.68, y = 4.59, z = 2.02, h = 300.95, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1483,7 +1496,7 @@ Config.Shells = {
     ["Default V2 Medium 1"] = { 
         label = "Default V2 Medium 1",
         hash = `medium_housing1_k4mb1`,
-        doorOffset = { x = -0.218689, y = -5.909744, z = 0.01, h = 181.201706, width = 2.0  },
+        doorOffset = { x = -0.27, y = -5.81, z = -0.57, h = 180.64, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1499,7 +1512,23 @@ Config.Shells = {
     ["Default V2 Medium 2"] = { 
         label = "Default V2 Medium 2",
         hash = `medium_housing2_k4mb1`,
-        doorOffset = { x = 6.04, y = 0.34, z = 1.03, h = 357.99, width = 2.0  },
+        doorOffset = { x = 5.89, y = 0.33, z = -0.66, h = 180.12, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/CNl6Y6U.jpeg",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Default V2 Medium 3"] = { 
+        label = "Default V2 Medium 3",
+        hash = `medium_housing3_k4mb1`,
+        doorOffset = { x = 5.81, y = -1.68, z = 1.20, h = 272.68, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1515,7 +1544,7 @@ Config.Shells = {
     ["Default V2 Modern 1"] = { 
         label = "Default V2 Modern 1",
         hash = `modern_housing1_k4mb1`,
-        doorOffset = { x = 4.29, y = 10.52, z = 2.30, h = 178.92, width = 2.0  },
+        doorOffset = { x = -1.26, y = -26.40, z = -2.43, h = 212.82, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1531,7 +1560,7 @@ Config.Shells = {
     ["Default V2 Modern 2"] = { 
         label = "Default V2 Modern 2",
         hash = `modern_housing2_k4mb1`,
-        doorOffset = { x = -1.83, y = 10.53, z = 2.30, h = 357.50, width = 2.0 },
+        doorOffset = { x = -1.80, y = 10.58, z = 1.35, h = 0.44, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1547,7 +1576,7 @@ Config.Shells = {
     ["Default V2 Modern 3"] = { 
         label = "Default V2 Modern 3",
         hash = `modern_housing3_k4mb1`,
-        doorOffset = { x = -3.39, y = -1.45, z = 4.65, h = 90.77, width = 2.0  },
+        doorOffset = { x = -3.26, y = -1.64, z = 1.24, h = 272.65, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1565,7 +1594,7 @@ Config.Shells = {
     ["Vinewood House 1"] = { 
         label = "Vinewood House 1",
         hash = `vinewood_housing1_k4mb1`,
-        doorOffset = { x = 11.113953, y = -2.744141, z = -1.96, h = 2.11, width = 2.0  },
+        doorOffset = { x = 11.21, y = -2.79, z = -2.36, h = 4.25, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1581,7 +1610,7 @@ Config.Shells = {
     ["Vinewood House 2"] = { 
         label = "Vinewood House 2",
         hash = `vinewood_housing2_k4mb1`,
-        doorOffset = { x = 1.57, y = 4.96, z = 2.63, h = 2.11, width = 2.0  },
+        doorOffset = { x = 1.60, y = 4.92, z = 1.71, h = 354.53, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1597,7 +1626,7 @@ Config.Shells = {
     ["Vinewood House 3"] = { 
         label = "Vinewood House 3",
         hash = `vinewood_housing3_k4mb1`,
-        doorOffset = { x = 3.376343, y = 7.023643, z = -1.314102, h = 358.111084, width = 2.0 },
+        doorOffset = { x = 3.32, y = 7.08, z = -2.32, h = 0.30, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1615,7 +1644,7 @@ Config.Shells = {
     ["Gun Warehouse"] = { 
         label = "Gun Warehouse",
         hash = `gunworkshop_k4mb1`,
-        doorOffset = { x = 0.192078, y = 4.834053, z = 0.04474, h = 13.497379, width = 2.0 },
+        doorOffset = { x = 0.05, y = 4.87, z = -0.81, h = 359.00, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1631,7 +1660,7 @@ Config.Shells = {
     ["Luxury House 1"] = { 
         label = "Luxury House 1",
         hash = `luxury_housing1_k4mb1`,
-        doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
+        doorOffset = { x = -6.25, y = -0.95, z = -0.70, h = 86.81, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1647,7 +1676,7 @@ Config.Shells = {
     ["Luxury House 2"] = { 
         label = "Luxury House 2",
         hash = `luxury_housing2_k4mb1`,
-        doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
+        doorOffset = { x = -6.33, y = -0.95, z = -0.70, h = 91.23, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1663,7 +1692,7 @@ Config.Shells = {
     ["Luxury House 3"] = { 
         label = "Luxury House 3",
         hash = `luxury_housing3_k4mb1`,
-        doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
+        doorOffset = { x = -6.27, y = -0.92, z = -0.70, h = 90.40, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1679,7 +1708,7 @@ Config.Shells = {
     ["Luxury House 4"] = { 
         label = "Luxury House 4",
         hash = `luxury_housing4_k4mb1`,
-        doorOffset = { x = -6.254883, y = -0.971245, z = 0.290186, h = 90.720238, width = 2.0 },
+        doorOffset = { x = -6.34, y = -0.98, z = -0.70, h = 88.90, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1695,7 +1724,7 @@ Config.Shells = {
     ["Manor House"] = { 
         label = "Manor House",
         hash = `manor_housing1_k4mb1`,
-        doorOffset = { x = 6.998413, y = -9.082809, z = -4.461197, h = 171.419128, width = 2.0 },
+        doorOffset = { x = 6.72, y = -9.04, z = -4.97, h = 182.04, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1711,7 +1740,7 @@ Config.Shells = {
     ["Garage 1"] = { 
         label = "Garage 1",
         hash = `new_garages1_k4mb1`,
-        doorOffset = { x = -0.074097, y = 14.418221, z = 0.227368, h = 4.358186, width = 2.0 },
+        doorOffset = { x = -0.10, y = 14.41, z = 3.46, h = 2.22, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1727,7 +1756,7 @@ Config.Shells = {
     ["Garage 2"] = { 
         label = "Garage 2",
         hash = `new_garages2_k4mb1`,
-        doorOffset = { x = -3.840881, y = 0.061546, z = 0.271158, h = 93.910896, width = 2.0 },
+        doorOffset = { x = -3.90, y = -0.18, z = -0.68, h = 104.63, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1743,7 +1772,7 @@ Config.Shells = {
     ["Garage 3"] = { 
         label = "Garage 3",
         hash = `new_garages3_k4mb1`,
-        doorOffset = { x = -3.840881, y = 0.061546, z = 0.271158, h = 93.910896, width = 2.0 },
+        doorOffset = { x = -3.90, y = -0.16, z = -0.68, h = 87.94, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1759,7 +1788,7 @@ Config.Shells = {
     ["Garage 4"] = { 
         label = "Garage 4",
         hash = `new_garages4_k4mb1`,
-        doorOffset = { x = 8.864685, y = 1.396446, z = 0.240021, h = 257.749420, width = 2.0 },
+        doorOffset = { x = 8.91, y = 1.49, z = -0.75, h = 269.46, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1775,7 +1804,7 @@ Config.Shells = {
     ["Safehouse"] = { 
         label = "Safehouse",
         hash = `safehouse_k4mb1`,
-        doorOffset = { x = -5.219299, y = 0.992210, z = 0.422609, h = 90.287308, width = 2.0 },
+        doorOffset = { x = -5.30, y = 1.05, z = -0.83, h = 88.61, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1791,7 +1820,7 @@ Config.Shells = {
     ["Warehouse New"] = { 
         label = "Warehouse New",
         hash = `warehouse_k4mb1`,
-        doorOffset = { x = 13.626404, y = -7.377777, z = 0.062355, h = 271.706299, width = 2.0 },
+        doorOffset = { x = 13.71, y = -7.22, z = -2.07, h = 268.68, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1809,7 +1838,7 @@ Config.Shells = {
     ["Basement 1"] = {
         label = "Basement 1",
         hash = `k4mb1_basement1_shell`,
-        doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
+        doorOffset = { x = -4.41, y = -4.87, z = 1.60, h = 270.72, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1825,7 +1854,7 @@ Config.Shells = {
     ["Basement 2"] = {
         label = "Basement 2",
         hash = `k4mb1_basement2_shell`,
-        doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
+        doorOffset = { x = -4.41, y = -4.87, z = 1.60, h = 270.72, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1841,7 +1870,7 @@ Config.Shells = {
     ["Basement 3"] = {
         label = "Basement 3",
         hash = `k4mb1_basement3_shell`,
-        doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
+        doorOffset = { x = -4.41, y = -4.87, z = 1.60, h = 270.72, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1857,7 +1886,7 @@ Config.Shells = {
     ["Basement 4"] = {
         label = "Basement 1",
         hash = `k4mb1_basement4_shell`,
-        doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
+        doorOffset = { x = -4.41, y = -4.87, z = 1.60, h = 270.72, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1873,7 +1902,7 @@ Config.Shells = {
     ["Basement 5"] = {
         label = "Basement 5",
         hash = `k4mb1_basement5_shell`,
-        doorOffset = { x = -4.433105, y = -5.026131, z = 2.087505, h = 282.243042, width = 2.0 },
+        doorOffset = { x = -4.41, y = -4.87, z = 1.60, h = 270.72, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1891,7 +1920,7 @@ Config.Shells = {
     ["Casino Hotel"] = {
         label = "Casino Hotel",
         hash = `k4mb1_casinohotel_shell`,
-        doorOffset = { x = -3.187805, y = 0.033974, z = 0.269237, h = 89.810524, width = 2.0 },
+        doorOffset = { x = -3.19, y = 0.01, z = -0.58, h = 89.16, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1909,7 +1938,7 @@ Config.Shells = {
     ["New House 1"] = {
         label = "New House 1",
         hash = `k4mb1_house1_shell`,
-        doorOffset = { x = -3.067688, y = -4.681236, z = 0.251027, h = 175.452164, width = 2.0 },
+        doorOffset = { x = -3.09, y = -4.76, z = -0.46, h = 181.02, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1925,7 +1954,7 @@ Config.Shells = {
     ["New House 2"] = {
         label = "New House 2",
         hash = `k4mb1_house2_shell`,
-        doorOffset = { x = -8.668701, y = 1.073402, z = -2.66641, h = 91.663055, width = 2.0 },
+        doorOffset = { x = -8.66, y = 1.11, z = -3.18, h = 92.95, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1941,7 +1970,7 @@ Config.Shells = {
     ["New House 3"] = {
         label = "New House 3",
         hash = `k4mb1_house3_shell`,
-        doorOffset = { x = 8.915161, y = -7.808540, z = -2.778366, h = 179.078522, width = 2.0 },
+        doorOffset = { x = 8.89, y = -7.77, z = -2.79, h = 178.50, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1957,7 +1986,7 @@ Config.Shells = {
     ["New House 4"] = {
         label = "New House 4",
         hash = `k4mb1_house4_shell`,
-        doorOffset = { x = -2.266785, y = -2.810730, z = -0.477043, h = 172.800339, width = 2.0 },
+        doorOffset = { x = 3.72, y = 7.52, z = -1.99, h = 5.54, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1975,7 +2004,7 @@ Config.Shells = {
     ["Furnished Office 1"] = {
         label = "Furnished Office 1",
         hash = `k4mb1_furnishedoffice1_shell`,
-        doorOffset = { x = 3.719788, y = -2.079552, z = 0.209363, h = 280.910675, width = 2.0 },
+        doorOffset = { x = 3.63, y = -2.07, z = -0.92, h = 271.33, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -1991,7 +2020,7 @@ Config.Shells = {
     ["Furnished Office 2"] = {
         label = "Furnished Office 2",
         hash = `k4mb1_furnishedoffice2_shell`,
-        doorOffset = { x = 4.511353, y = 3.777588, z = 0.236115, h = 0.092184, width = 2.0 },
+        doorOffset = { x = 4.31, y = 3.90, z = -0.75, h = 357.47, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2007,7 +2036,7 @@ Config.Shells = {
     ["Furnished Office 3"] = {
         label = "Furnished Office 3",
         hash = `k4mb1_furnishedoffice3_shell`,
-        doorOffset = { x = -0.394165, y = -0.269791, z = 0.284723, h = 271.696899, width = 2.0 },
+        doorOffset = { x = -0.28, y = 5.87, z = -0.69, h = 269.22, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2023,7 +2052,7 @@ Config.Shells = {
     ["Furnished Office 4"] = {
         label = "Furnished Office 4",
         hash = `k4mb1_furnishedoffice4_shell`,
-        doorOffset = { x = 8.910767, y = -2.257172, z = -0.50, h = 271.956726, width = 2.0 },
+        doorOffset = { x = 8.96, y = -2.30, z = -1.55, h = 272.64, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2039,7 +2068,7 @@ Config.Shells = {
     ["Furnished Office 5"] = {
         label = "Furnished Office 5",
         hash = `k4mb1_furnishedoffice5_shell`,
-        doorOffset = { x = 0.082825, y = -14.847366, z = -2.064041, h = 176.828186, width = 2.0 },
+        doorOffset = { x = 0.21, y = -14.86, z = -3.07, h = 175.08, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2057,7 +2086,7 @@ Config.Shells = {
     ["Hood House"] = {
         label = "Hood House",
         hash = `k4mb1_hoodhouse1_shell`,
-        doorOffset = { x = -2.302673, y = -7.549805, z = 0.990021, h = 273.597229, width = 2.0 },
+        doorOffset = { x = -2.22, y = -7.40, z = 1.00, h = 271.62, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2075,7 +2104,7 @@ Config.Shells = {
     ["Laundry Place"] = {
         label = "Laundry Place",
         hash = `k4mb1_laundry_shell`,
-        doorOffset = { x = -9.774292, y = 6.686043, z = -2.103569, h = 0.829192, width = 2.0 },
+        doorOffset = { x = 10.59, y = -6.00, z = -2.39, h = 180.76, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2093,7 +2122,7 @@ Config.Shells = {
     ["Paleto House"] = {
         label = "Paleto House",
         hash = `k4mb1_palhouse1_shell`,
-        doorOffset = { x = -0.504944, y = 5.641617, z = -0.653427, h = 274.895630, width = 2.0 },
+        doorOffset = { x = -0.54, y = 5.71, z = -1.66, h = 263.15, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2111,7 +2140,7 @@ Config.Shells = {
     ["Sandy House"] = {
         label = "Sandy House",
         hash = `k4mb1_sandyhouse1_shell`,
-        doorOffset = { x = 1.784729, y = -4.900810, z = 0.204388, h = 185.714050, width = 2.0 },
+        doorOffset = { x = -3.71, y = 2.14, z = 0.09, h = 2.52, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2129,7 +2158,7 @@ Config.Shells = {
     ["Empty House"] = {
         label = "Empty House",
         hash = `kambi_emptyhouse1`,
-        doorOffset = { x = -0.754883, y = -2.407021, z = 1.690036, h = 89.197845, width = 2.0 },
+        doorOffset = { x = -0.81, y = -2.38, z = 1.00, h = 91.42, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2147,7 +2176,7 @@ Config.Shells = {
     ["Furnished New House"] = {
         label = "Furnished New House",
         hash = `kambi_furnishedhouse1`,
-        doorOffset = { x = -0.752930, y = -2.258316, z = 0.990021, h = 91.935936, width = 2.0 },
+        doorOffset = { x = -0.82, y = -2.36, z = 1.00, h = 90.36, width = 2.0 },
         stash = {
             maxweight = 8000000,
             slots = 120,
@@ -2155,6 +2184,312 @@ Config.Shells = {
         imgs = {
             {
                 url = "https://i.imgur.com/kAoRRdp.jpeg",
+                label = "Main",
+            },
+        },
+    },
+
+    -- December 2023 Update
+
+    ["Trap House 1"] = {
+        label = "Trap House 1",
+        hash = `k4mb1_trap_shell`,
+        doorOffset = { x = -7.10, y = -1.46, z = -0.25, h = 0.39, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/zFzZ77D.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Trap House 2"] = {
+        label = "Trap House 2",
+        hash = `k4mb1_trap2_shell`,
+        doorOffset = { x = -7.18, y = -1.45, z = -0.25, h = 359.45, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/rPeP9fn.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Acid House 1"] = {
+        label = "Acid House 1",
+        hash = `k4mb1_acid_shell`,
+        doorOffset = { x = -2.66, y = 1.11, z = 0.94, h = 358.89, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/quYdC6d.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Acid House 2"] = {
+        label = "Acid House 2",
+        hash = `k4mb1_acid2_shell`,
+        doorOffset = { x = -2.72, y = 1.11, z = 0.94, h = 1.51, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/FspXiOv.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Classic House 4"] = {
+        label = "Classic House 4",
+        hash = `k4mb1_classic4_shell`,
+        doorOffset = { x = -2.72, y = 1.11, z = 0.94, h = 1.51, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/mnCp0e2.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Classic House 5"] = {
+        label = "Classic House 5",
+        hash = `k4mb1_classic5_shell`,
+        doorOffset = { x = -2.72, y = 1.11, z = 0.94, h = 1.51, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/Vhftz2n.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Classic House 6"] = {
+        label = "Classic House 6",
+        hash = `k4mb1_classic6_shell`,
+        doorOffset = { x = 4.78, y = -2.20, z = -3.38, h = 273.61, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/bM3GXqk.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Loft 1"] = {
+        label = "Loft 1",
+        hash = `k4mb1_loft1_shell`,
+        doorOffset = { x = 6.75, y = -3.00, z = 1.00, h = 266.10, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/D0OWEhm.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Loft 2"] = {
+        label = "Loft 2",
+        hash = `k4mb1_loft2_shell`,
+        doorOffset = { x = 8.63, y = 0.90, z = 1.00, h = 270.87, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/i53V1cG.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["Loft 3"] = {
+        label = "Loft 3",
+        hash = `k4mb1_loft3_shell`,
+        doorOffset = { x = 5.80, y = -0.46, z = 1.00, h = 276.01, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/XkdN8V1.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Apartment 1"] = {
+        label = "New Apartment 1",
+        hash = `k4mb1_apa1_shell`,
+        doorOffset = { x = -20.82, y = -2.33, z = 1.79, h = 90.82, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/eHa0Tug.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Apartment 2"] = {
+        label = "New Apartment 2",
+        hash = `k4mb1_apa2_shell`,
+        doorOffset = { x = -20.75, y = -2.37, z = 1.79, h = 96.21, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/ae8P8A5.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Apartment 3"] = {
+        label = "New Apartment 3",
+        hash = `k4mb1_apa3_shell`,
+        doorOffset = { x = -20.81, y = -2.50, z = 1.79, h = 90.56, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/XkdN8V1.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Biker 1"] = {
+        label = "New Biker 1",
+        hash = `k4mb1_biker1_shell`,
+        doorOffset = { x = 7.62, y = -11.10, z = 0.25, h = 182.14, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/Bjj7OpQ.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Biker 2"] = {
+        label = "New Biker 2",
+        hash = `k4mb1_biker2_shell`,
+        doorOffset = { x = -10.60, y = 3.48, z = 1.00, h = 0.58, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/3uaNp7S.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Biker 3"] = {
+        label = "New Biker 3",
+        hash = `k4mb1_biker3_shell`,
+        doorOffset = { x = -8.44, y = -0.55, z = -1.09, h = 177.14, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/AAgcvOk.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Motel 1"] = {
+        label = "New Motel 1",
+        hash = `k4mb1_motel1_shell`,
+        doorOffset = { x = -0.19, y = -0.02, z = 1.00, h = 91.03, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/AG70HAh.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Motel 2"] = {
+        label = "New Motel 2",
+        hash = `k4mb1_motel2_shell`,
+        doorOffset = { x = -0.19, y = -0.01, z = 1.00, h = 90.53, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/lqxJfJN.png",
+                label = "Main",
+            },
+        },
+    },
+
+    ["New Drug 1"] = {
+        label = "New Drug 1",
+        hash = `k4mb1_drug_shell`,
+        doorOffset = { x = 10.93, y = 2.07, z = -1.87, h = 267.35, width = 2.0 },
+        stash = {
+            maxweight = 8000000,
+            slots = 120,
+        },
+        imgs = {
+            {
+                url = "https://i.imgur.com/yECYzqi.png",
                 label = "Main",
             },
         },
