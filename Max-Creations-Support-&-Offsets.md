@@ -198,5 +198,89 @@ Config.Shells = {
         imgs = {
         },
     },
+
+    ["Luxury Apart v2"] = {
+        label = "Luxury Apart v2",
+        hash = `max_luxury_apartv2`,
+        doorOffset = { x = -10.704, y = 1.84, z = 0.77, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
+
+    ["Unfurnished Luxury Apart v2"] = {
+        label = "Unfurnished Luxury Apart v2",
+        hash = `max_luxury_apartv2uf`,
+        doorOffset = { x = -10.704, y = 1.84, z = 0.77, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
+
+    ["Mansion V2"] = {
+        label = "Mansion V2",
+        hash = `shell_mansion1`,
+        doorOffset = { x = -1.462, y = 11.379, z = -3.558, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
+
+    ["Unfurnished Apart 1"] = {
+        label = "Unfurnished Apart 1",
+        hash = `shell_apart1`,
+        doorOffset = { x = 3.499, y = -7.409, z = 5.833, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
+
+    ["Unfurnished Apart 2"] = {
+        label = "Unfurnished Apart 2",
+        hash = `shell_apart2`,
+        doorOffset = { x = -2.641, y = 1.298, z = 0.062, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
+
+    ["Unfurnished Apart 3"] = {
+        label = "Unfurnished Apart 3",
+        hash = `shell_apart3`,
+        doorOffset = { x = 7.346, y = -1.307, z = 1.505, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
+    
+    ["Unfurnished Modernapart"] = {
+        label = "Unfurnished Modernapart",
+        hash = `shell_modernapart`,
+        doorOffset = { x = -6.453, y = 0.918, z = -1.931, h = 182.040482, width = 2.0 },
+        stash = {
+            maxweight = 10000, 
+            slots = 12,
+        },
+        imgs = {
+        },
+    },
 }
 ```
